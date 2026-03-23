@@ -1,0 +1,11 @@
+name: "bluetooth"
+display_name: "Bluetooth Manager"
+description: "Scan, pair, connect, and disconnect Bluetooth devices. Supports phone audio input, speaker output, and bridge mode."
+version: "1.0.0"
+min_jarvis_version: "0.9.0"
+license: "MIT"
+author:
+  github: "alexberardi"
+categories: ["hardware", "audio"]
+platforms: ["linux"]
+keywords: ["bluetooth", "pair", "connect", "speaker", "audio", "discoverable"]
